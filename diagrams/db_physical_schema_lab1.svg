@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1740" height="1550" viewBox="0 0 1740 1550">
+  <defs>
+    <marker id="arrow-open" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 10.5 6 L 1 10.5" fill="none" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-solid" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 10.5 6 L 1 10.5 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 10.5 6 L 1 10.5 z" fill="#15803d"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 10.5 6 L 1 10.5 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arrow-purple" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 10.5 6 L 1 10.5 z" fill="#6d28d9"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 10.5 6 L 1 10.5 z" fill="#1d4ed8"/>
+    </marker>
+    <filter id="shadow" x="-3%" y="-3%" width="106%" height="108%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0f172a" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <rect width="1740" height="1550" fill="#ffffff"/>
+
+  <rect x="24" y="16" width="1692" height="58" rx="7" fill="#1e3a5f"/>
+  <text x="870.0" y="52.8" text-anchor="middle" font-family="FreeSans, Arial, sans-serif" font-size="23" font-weight="bold" font-style="normal" fill="#ffffff">Физическая структура базы данных AlfaBankDb (3НФ, SQL Server LocalDB — ЛР №1, рис. 5)</text>
+  <rect x="44" y="96" width="465" height="321" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="2.0" filter="url(#shadow)"/>
+  <rect x="44" y="96" width="465" height="38" rx="6" fill="#1d4ed8"/>
+  <rect x="44" y="128" width="465" height="6" fill="#1d4ed8"/>
+  <text x="58" y="122" font-family="FreeSans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#ffffff">Users</text>
+  <text x="54" y="155" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#b91c1c">PK</text>
+  <text x="108" y="155" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="bold" fill="#0f172a">Id</text>
+  <text x="499" y="155" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">INT IDENTITY(1,1)</text>
+  <text x="54" y="182" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#6d28d9">UQ</text>
+  <text x="108" y="182" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">Login</text>
+  <text x="499" y="182" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">NVARCHAR(100)</text>
+  <text x="54" y="209" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="108" y="209" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">PasswordHash</text>
+  <text x="499" y="209" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">NVARCHAR(512)</text>
+  <text x="54" y="236" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="108" y="236" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">FullName</text>
+  <text x="499" y="236" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">NVARCHAR(200)</text>
+  <text x="54" y="263" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="108" y="263" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">Role</text>
+  <text x="499" y="263" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">INT</text>
+  <text x="54" y="290" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="108" y="290" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">IsActive</text>
+  <text x="499" y="290" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">BIT</text>
+  <text x="54" y="317" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="108" y="317" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">CreatedAt</text>
+  <text x="499" y="317" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">DATETIME2</text>
+  <rect x="45" y="331" width="463" height="28" fill="#e2e8f0"/>
+  <line x1="44" y1="331" x2="509" y2="331" stroke="#64748b" stroke-width="1.3"/>
+  <text x="56" y="350" font-family="FreeSans, Arial, sans-serif" font-size="14.5" font-weight="bold" fill="#0f172a">Indexes</text>
+  <text x="58" y="377" font-family="FreeMono, monospace" font-size="13.5" fill="#0f172a">PRIMARY (Id)</text>
+  <text x="58" y="400" font-family="FreeMono, monospace" font-size="13.5" fill="#0f172a">UQ IX_Users_Login (Login)</text>
+  <rect x="605" y="96" width="520" height="375" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="2.0" filter="url(#shadow)"/>
+  <rect x="605" y="96" width="520" height="38" rx="6" fill="#1d4ed8"/>
+  <rect x="605" y="128" width="520" height="6" fill="#1d4ed8"/>
+  <text x="619" y="122" font-family="FreeSans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#ffffff">ClientProfiles</text>
+  <text x="615" y="155" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#b91c1c">PK</text>
+  <text x="669" y="155" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="bold" fill="#0f172a">Id</text>
+  <text x="1115" y="155" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">INT IDENTITY(1,1)</text>
+  <text x="615" y="182" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#1d4ed8">FK,UQ</text>
+  <text x="669" y="182" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">UserId</text>
+  <text x="1115" y="182" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">INT</text>
+  <text x="615" y="209" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="669" y="209" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">PassportNumber</text>
+  <text x="1115" y="209" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">NVARCHAR(30)</text>
+  <text x="615" y="236" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="669" y="236" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">BirthDate</text>
+  <text x="1115" y="236" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">DATE</text>
+  <text x="615" y="263" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="669" y="263" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">RegistrationAddress</text>
+  <text x="1115" y="263" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">NVARCHAR(300)</text>
+  <text x="615" y="290" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="669" y="290" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">EmployerName</text>
+  <text x="1115" y="290" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">NVARCHAR(300)</text>
+  <text x="615" y="317" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="669" y="317" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">EmploymentMonths</text>
+  <text x="1115" y="317" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">INT</text>
+  <text x="615" y="344" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="669" y="344" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">MonthlyIncome</text>
+  <text x="1115" y="344" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">DECIMAL(18,2)</text>
+  <text x="615" y="371" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="669" y="371" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">MonthlyExpenses</text>
+  <text x="1115" y="371" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">DECIMAL(18,2)</text>
+  <rect x="606" y="385" width="518" height="28" fill="#e2e8f0"/>
+  <line x1="605" y1="385" x2="1125" y2="385" stroke="#64748b" stroke-width="1.3"/>
+  <text x="617" y="404" font-family="FreeSans, Arial, sans-serif" font-size="14.5" font-weight="bold" fill="#0f172a">Indexes</text>
+  <text x="619" y="431" font-family="FreeMono, monospace" font-size="13.5" fill="#0f172a">PRIMARY (Id)</text>
+  <text x="619" y="454" font-family="FreeMono, monospace" font-size="13.5" fill="#0f172a">UQ IX_ClientProfiles_UserId</text>
+  <rect x="1225" y="96" width="490" height="379" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="2.0" filter="url(#shadow)"/>
+  <rect x="1225" y="96" width="490" height="38" rx="6" fill="#1d4ed8"/>
+  <rect x="1225" y="128" width="490" height="6" fill="#1d4ed8"/>
+  <text x="1239" y="122" font-family="FreeSans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#ffffff">CreditProducts</text>
+  <text x="1235" y="155" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#b91c1c">PK</text>
+  <text x="1289" y="155" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="bold" fill="#0f172a">Id</text>
+  <text x="1705" y="155" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">INT IDENTITY(1,1)</text>
+  <text x="1235" y="182" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="1289" y="182" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">Name</text>
+  <text x="1705" y="182" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">NVARCHAR(150)</text>
+  <text x="1235" y="209" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="1289" y="209" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">AnnualInterestRate</text>
+  <text x="1705" y="209" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">DECIMAL(5,2)</text>
+  <text x="1235" y="236" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="1289" y="236" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">MinAmount</text>
+  <text x="1705" y="236" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">DECIMAL(18,2)</text>
+  <text x="1235" y="263" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="1289" y="263" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">MaxAmount</text>
+  <text x="1705" y="263" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">DECIMAL(18,2)</text>
+  <text x="1235" y="290" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="1289" y="290" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">MinTermMonths</text>
+  <text x="1705" y="290" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">INT</text>
+  <text x="1235" y="317" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="1289" y="317" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">MaxTermMonths</text>
+  <text x="1705" y="317" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">INT</text>
+  <text x="1235" y="344" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="1289" y="344" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">Description</text>
+  <text x="1705" y="344" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">NVARCHAR(500)</text>
+  <text x="1235" y="371" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="1289" y="371" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">IsActive</text>
+  <text x="1705" y="371" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">BIT</text>
+  <text x="1235" y="398" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="1289" y="398" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">CreatedAt</text>
+  <text x="1705" y="398" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">DATETIME2</text>
+  <rect x="1226" y="412" width="488" height="28" fill="#e2e8f0"/>
+  <line x1="1225" y1="412" x2="1715" y2="412" stroke="#64748b" stroke-width="1.3"/>
+  <text x="1237" y="431" font-family="FreeSans, Arial, sans-serif" font-size="14.5" font-weight="bold" fill="#0f172a">Indexes</text>
+  <text x="1239" y="458" font-family="FreeMono, monospace" font-size="13.5" fill="#0f172a">PRIMARY (Id)</text>
+  <rect x="44" y="560" width="465" height="344" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="2.0" filter="url(#shadow)"/>
+  <rect x="44" y="560" width="465" height="38" rx="6" fill="#1d4ed8"/>
+  <rect x="44" y="592" width="465" height="6" fill="#1d4ed8"/>
+  <text x="58" y="586" font-family="FreeSans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#ffffff">ApplicationStatusHistory</text>
+  <text x="54" y="619" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#b91c1c">PK</text>
+  <text x="108" y="619" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="bold" fill="#0f172a">Id</text>
+  <text x="499" y="619" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">INT IDENTITY(1,1)</text>
+  <text x="54" y="646" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#1d4ed8">FK</text>
+  <text x="108" y="646" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">CreditApplicationId</text>
+  <text x="499" y="646" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">INT</text>
+  <text x="54" y="673" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="108" y="673" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">FromStatus</text>
+  <text x="499" y="673" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">INT</text>
+  <text x="54" y="700" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="108" y="700" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">ToStatus</text>
+  <text x="499" y="700" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">INT</text>
+  <text x="54" y="727" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="108" y="727" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">ChangedAt</text>
+  <text x="499" y="727" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">DATETIME2</text>
+  <text x="54" y="754" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#1d4ed8">FK</text>
+  <text x="108" y="754" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">ChangedByUserId</text>
+  <text x="499" y="754" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">INT</text>
+  <text x="54" y="781" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="108" y="781" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">Comment</text>
+  <text x="499" y="781" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">NVARCHAR(1000)</text>
+  <rect x="45" y="795" width="463" height="28" fill="#e2e8f0"/>
+  <line x1="44" y1="795" x2="509" y2="795" stroke="#64748b" stroke-width="1.3"/>
+  <text x="56" y="814" font-family="FreeSans, Arial, sans-serif" font-size="14.5" font-weight="bold" fill="#0f172a">Indexes</text>
+  <text x="58" y="841" font-family="FreeMono, monospace" font-size="13.5" fill="#0f172a">PRIMARY (Id)</text>
+  <text x="58" y="864" font-family="FreeMono, monospace" font-size="13.5" fill="#0f172a">IX_AppStatusHistory_AppId</text>
+  <text x="58" y="887" font-family="FreeMono, monospace" font-size="13.5" fill="#0f172a">IX_AppStatusHistory_ChangedBy</text>
+  <rect x="605" y="560" width="520" height="525" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="2.0" filter="url(#shadow)"/>
+  <rect x="605" y="560" width="520" height="38" rx="6" fill="#1d4ed8"/>
+  <rect x="605" y="592" width="520" height="6" fill="#1d4ed8"/>
+  <text x="619" y="586" font-family="FreeSans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#ffffff">CreditApplications</text>
+  <text x="615" y="619" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#b91c1c">PK</text>
+  <text x="669" y="619" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="bold" fill="#0f172a">Id</text>
+  <text x="1115" y="619" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">INT IDENTITY(1,1)</text>
+  <text x="615" y="646" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#1d4ed8">FK</text>
+  <text x="669" y="646" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">ClientProfileId</text>
+  <text x="1115" y="646" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">INT</text>
+  <text x="615" y="673" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#1d4ed8">FK</text>
+  <text x="669" y="673" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">CreditProductId</text>
+  <text x="1115" y="673" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">INT</text>
+  <text x="615" y="700" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="669" y="700" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">Amount</text>
+  <text x="1115" y="700" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">DECIMAL(18,2)</text>
+  <text x="615" y="727" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="669" y="727" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">TermMonths</text>
+  <text x="1115" y="727" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">INT</text>
+  <text x="615" y="754" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="669" y="754" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">Status</text>
+  <text x="1115" y="754" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">INT</text>
+  <text x="615" y="781" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="669" y="781" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">CreatedAt</text>
+  <text x="1115" y="781" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">DATETIME2</text>
+  <text x="615" y="808" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="669" y="808" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">ReviewedAt</text>
+  <text x="1115" y="808" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">DATETIME2 NULL</text>
+  <text x="615" y="835" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#1d4ed8">FK</text>
+  <text x="669" y="835" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">ReviewedByUserId</text>
+  <text x="1115" y="835" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">INT NULL</text>
+  <text x="615" y="862" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="669" y="862" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">DecisionComment</text>
+  <text x="1115" y="862" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">NVARCHAR(1000)</text>
+  <text x="615" y="889" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="669" y="889" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">ScorePoints</text>
+  <text x="1115" y="889" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">INT NULL</text>
+  <text x="615" y="916" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="669" y="916" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">PaymentSharePercent</text>
+  <text x="1115" y="916" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">DECIMAL(5,2) NULL</text>
+  <rect x="606" y="930" width="518" height="28" fill="#e2e8f0"/>
+  <line x1="605" y1="930" x2="1125" y2="930" stroke="#64748b" stroke-width="1.3"/>
+  <text x="617" y="949" font-family="FreeSans, Arial, sans-serif" font-size="14.5" font-weight="bold" fill="#0f172a">Indexes</text>
+  <text x="619" y="976" font-family="FreeMono, monospace" font-size="13.5" fill="#0f172a">PRIMARY (Id)</text>
+  <text x="619" y="999" font-family="FreeMono, monospace" font-size="13.5" fill="#0f172a">IX_CreditApplications_Status_CreatedAt</text>
+  <text x="619" y="1022" font-family="FreeMono, monospace" font-size="13.5" fill="#0f172a">IX_CreditApplications_ClientProfileId</text>
+  <text x="619" y="1045" font-family="FreeMono, monospace" font-size="13.5" fill="#0f172a">IX_CreditApplications_CreditProductId</text>
+  <text x="619" y="1068" font-family="FreeMono, monospace" font-size="13.5" fill="#0f172a">IX_CreditApplications_ReviewedByUserId</text>
+  <rect x="1225" y="560" width="490" height="348" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="2.0" filter="url(#shadow)"/>
+  <rect x="1225" y="560" width="490" height="38" rx="6" fill="#1d4ed8"/>
+  <rect x="1225" y="592" width="490" height="6" fill="#1d4ed8"/>
+  <text x="1239" y="586" font-family="FreeSans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#ffffff">Credits</text>
+  <text x="1235" y="619" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#b91c1c">PK</text>
+  <text x="1289" y="619" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="bold" fill="#0f172a">Id</text>
+  <text x="1705" y="619" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">INT IDENTITY(1,1)</text>
+  <text x="1235" y="646" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#1d4ed8">FK,UQ</text>
+  <text x="1289" y="646" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">CreditApplicationId</text>
+  <text x="1705" y="646" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">INT</text>
+  <text x="1235" y="673" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="1289" y="673" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">IssuedOn</text>
+  <text x="1705" y="673" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">DATE</text>
+  <text x="1235" y="700" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="1289" y="700" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">Amount</text>
+  <text x="1705" y="700" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">DECIMAL(18,2)</text>
+  <text x="1235" y="727" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="1289" y="727" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">AnnualInterestRate</text>
+  <text x="1705" y="727" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">DECIMAL(5,2)</text>
+  <text x="1235" y="754" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="1289" y="754" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">TermMonths</text>
+  <text x="1705" y="754" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">INT</text>
+  <text x="1235" y="781" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="1289" y="781" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">Status</text>
+  <text x="1705" y="781" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">INT</text>
+  <text x="1235" y="808" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="1289" y="808" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">ClosedOn</text>
+  <text x="1705" y="808" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">DATE NULL</text>
+  <rect x="1226" y="822" width="488" height="28" fill="#e2e8f0"/>
+  <line x1="1225" y1="822" x2="1715" y2="822" stroke="#64748b" stroke-width="1.3"/>
+  <text x="1237" y="841" font-family="FreeSans, Arial, sans-serif" font-size="14.5" font-weight="bold" fill="#0f172a">Indexes</text>
+  <text x="1239" y="868" font-family="FreeMono, monospace" font-size="13.5" fill="#0f172a">PRIMARY (Id)</text>
+  <text x="1239" y="891" font-family="FreeMono, monospace" font-size="13.5" fill="#0f172a">UQ IX_Credits_CreditApplicationId</text>
+  <rect x="605" y="1125" width="520" height="421" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="2.0" filter="url(#shadow)"/>
+  <rect x="605" y="1125" width="520" height="38" rx="6" fill="#1d4ed8"/>
+  <rect x="605" y="1157" width="520" height="6" fill="#1d4ed8"/>
+  <text x="619" y="1151" font-family="FreeSans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#ffffff">Payments</text>
+  <text x="615" y="1184" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#b91c1c">PK</text>
+  <text x="669" y="1184" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="bold" fill="#0f172a">Id</text>
+  <text x="1115" y="1184" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">INT IDENTITY(1,1)</text>
+  <text x="615" y="1211" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#1d4ed8">FK</text>
+  <text x="669" y="1211" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">CreditId</text>
+  <text x="1115" y="1211" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">INT</text>
+  <text x="615" y="1238" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#1d4ed8">FK,UQ</text>
+  <text x="669" y="1238" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">CreditScheduleItemId</text>
+  <text x="1115" y="1238" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">INT</text>
+  <text x="615" y="1265" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="669" y="1265" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">PaidOn</text>
+  <text x="1115" y="1265" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">DATE</text>
+  <text x="615" y="1292" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="669" y="1292" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">Amount</text>
+  <text x="1115" y="1292" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">DECIMAL(18,2)</text>
+  <text x="615" y="1319" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="669" y="1319" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">Status</text>
+  <text x="1115" y="1319" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">INT</text>
+  <text x="615" y="1346" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="669" y="1346" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">Comment</text>
+  <text x="1115" y="1346" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">NVARCHAR(1000)</text>
+  <text x="615" y="1373" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="669" y="1373" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">CreatedAt</text>
+  <text x="1115" y="1373" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">DATETIME2</text>
+  <text x="615" y="1400" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#1d4ed8">FK</text>
+  <text x="669" y="1400" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">RegisteredByUserId</text>
+  <text x="1115" y="1400" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">INT</text>
+  <rect x="606" y="1414" width="518" height="28" fill="#e2e8f0"/>
+  <line x1="605" y1="1414" x2="1125" y2="1414" stroke="#64748b" stroke-width="1.3"/>
+  <text x="617" y="1433" font-family="FreeSans, Arial, sans-serif" font-size="14.5" font-weight="bold" fill="#0f172a">Indexes</text>
+  <text x="619" y="1460" font-family="FreeMono, monospace" font-size="13.5" fill="#0f172a">PRIMARY (Id)</text>
+  <text x="619" y="1483" font-family="FreeMono, monospace" font-size="13.5" fill="#0f172a">IX_Payments_CreditId</text>
+  <text x="619" y="1506" font-family="FreeMono, monospace" font-size="13.5" fill="#0f172a">UQ IX_Payments_CreditScheduleItemId</text>
+  <text x="619" y="1529" font-family="FreeMono, monospace" font-size="13.5" fill="#0f172a">IX_Payments_RegisteredByUserId</text>
+  <rect x="1225" y="1085" width="490" height="402" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="2.0" filter="url(#shadow)"/>
+  <rect x="1225" y="1085" width="490" height="38" rx="6" fill="#1d4ed8"/>
+  <rect x="1225" y="1117" width="490" height="6" fill="#1d4ed8"/>
+  <text x="1239" y="1111" font-family="FreeSans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#ffffff">CreditScheduleItems</text>
+  <text x="1235" y="1144" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#b91c1c">PK</text>
+  <text x="1289" y="1144" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="bold" fill="#0f172a">Id</text>
+  <text x="1705" y="1144" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">INT IDENTITY(1,1)</text>
+  <text x="1235" y="1171" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#1d4ed8">FK</text>
+  <text x="1289" y="1171" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">CreditId</text>
+  <text x="1705" y="1171" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">INT</text>
+  <text x="1235" y="1198" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="1289" y="1198" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">Number</text>
+  <text x="1705" y="1198" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">INT</text>
+  <text x="1235" y="1225" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="1289" y="1225" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">DueDate</text>
+  <text x="1705" y="1225" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">DATE</text>
+  <text x="1235" y="1252" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="1289" y="1252" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">PaymentAmount</text>
+  <text x="1705" y="1252" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">DECIMAL(18,2)</text>
+  <text x="1235" y="1279" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="1289" y="1279" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">InterestAmount</text>
+  <text x="1705" y="1279" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">DECIMAL(18,2)</text>
+  <text x="1235" y="1306" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="1289" y="1306" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">PrincipalAmount</text>
+  <text x="1705" y="1306" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">DECIMAL(18,2)</text>
+  <text x="1235" y="1333" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="1289" y="1333" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">RemainingDebt</text>
+  <text x="1705" y="1333" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">DECIMAL(18,2)</text>
+  <text x="1235" y="1360" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="1289" y="1360" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">Status</text>
+  <text x="1705" y="1360" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">INT</text>
+  <text x="1235" y="1387" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#64748b">•</text>
+  <text x="1289" y="1387" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="normal" fill="#0f172a">PaidOn</text>
+  <text x="1705" y="1387" text-anchor="end" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#334155">DATE NULL</text>
+  <rect x="1226" y="1401" width="488" height="28" fill="#e2e8f0"/>
+  <line x1="1225" y1="1401" x2="1715" y2="1401" stroke="#64748b" stroke-width="1.3"/>
+  <text x="1237" y="1420" font-family="FreeSans, Arial, sans-serif" font-size="14.5" font-weight="bold" fill="#0f172a">Indexes</text>
+  <text x="1239" y="1447" font-family="FreeMono, monospace" font-size="13.5" fill="#0f172a">PRIMARY (Id)</text>
+  <text x="1239" y="1470" font-family="FreeMono, monospace" font-size="13.5" fill="#0f172a">UQ IX_CreditScheduleItems_CreditId_Number</text>
+  <path d="M 509,190 L 602,190" fill="none" stroke="#0f172a" stroke-width="2.2" marker-end="url(#arrow-solid)"/>
+  <text x="518" y="181" font-family="FreeSans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">1</text>
+  <text x="568" y="181" font-family="FreeSans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">0..1</text>
+  <rect x="514" y="200" width="84" height="20" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="556" y="215" text-anchor="middle" font-family="FreeMono, monospace" font-size="12.5" font-weight="bold" fill="#334155">CASCADE</text>
+  <path d="M 210,417 L 210,557" fill="none" stroke="#0f172a" stroke-width="2.2" marker-end="url(#arrow-solid)"/>
+  <text x="218" y="437" font-family="FreeSans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">1</text>
+  <text x="218" y="545" font-family="FreeSans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">∞</text>
+  <rect x="216" y="476.5" width="84" height="20" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="258" y="491.5" text-anchor="middle" font-family="FreeMono, monospace" font-size="12.5" font-weight="bold" fill="#334155">RESTRICT</text>
+  <path d="M 435,417 L 435,514 L 670,514 L 670,557" fill="none" stroke="#0f172a" stroke-width="2.2" marker-end="url(#arrow-solid)"/>
+  <text x="444" y="437" font-family="FreeSans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">0..1</text>
+  <text x="678" y="545" font-family="FreeSans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">∞</text>
+  <rect x="510" y="502" width="84" height="20" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="552" y="517" text-anchor="middle" font-family="FreeMono, monospace" font-size="12.5" font-weight="bold" fill="#334155">RESTRICT</text>
+  <path d="M 44,280 L 16,280 L 16,1465 L 602,1465" fill="none" stroke="#0f172a" stroke-width="2.2" marker-end="url(#arrow-solid)"/>
+  <text x="21" y="270" font-family="FreeSans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">1</text>
+  <text x="582" y="1456" font-family="FreeSans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">∞</text>
+  <rect x="233" y="1453" width="84" height="20" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="275" y="1468" text-anchor="middle" font-family="FreeMono, monospace" font-size="12.5" font-weight="bold" fill="#334155">RESTRICT</text>
+  <path d="M 865,471 L 865,557" fill="none" stroke="#0f172a" stroke-width="2.2" marker-end="url(#arrow-solid)"/>
+  <text x="874" y="491" font-family="FreeSans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">1</text>
+  <text x="874" y="545" font-family="FreeSans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">∞</text>
+  <rect x="876" y="503.5" width="84" height="20" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="918" y="518.5" text-anchor="middle" font-family="FreeMono, monospace" font-size="12.5" font-weight="bold" fill="#334155">CASCADE</text>
+  <path d="M 1310,475 L 1310,514 L 1055,514 L 1055,557" fill="none" stroke="#0f172a" stroke-width="2.2" marker-end="url(#arrow-solid)"/>
+  <text x="1318" y="495" font-family="FreeSans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">1</text>
+  <text x="1064" y="545" font-family="FreeSans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">∞</text>
+  <rect x="1140" y="502" width="84" height="20" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1182" y="517" text-anchor="middle" font-family="FreeMono, monospace" font-size="12.5" font-weight="bold" fill="#334155">RESTRICT</text>
+  <path d="M 605,700 L 512,700" fill="none" stroke="#0f172a" stroke-width="2.2" marker-end="url(#arrow-solid)"/>
+  <text x="586" y="691" font-family="FreeSans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">1</text>
+  <text x="522" y="691" font-family="FreeSans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">∞</text>
+  <rect x="516" y="710" width="84" height="20" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="558" y="725" text-anchor="middle" font-family="FreeMono, monospace" font-size="12.5" font-weight="bold" fill="#334155">CASCADE</text>
+  <path d="M 1125,700 L 1222,700" fill="none" stroke="#0f172a" stroke-width="2.2" marker-end="url(#arrow-solid)"/>
+  <text x="1135" y="691" font-family="FreeSans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">1</text>
+  <text x="1188" y="691" font-family="FreeSans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">0..1</text>
+  <rect x="1132" y="710" width="84" height="20" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1174" y="725" text-anchor="middle" font-family="FreeMono, monospace" font-size="12.5" font-weight="bold" fill="#334155">CASCADE</text>
+  <path d="M 1470,908 L 1470,1082" fill="none" stroke="#0f172a" stroke-width="2.2" marker-end="url(#arrow-solid)"/>
+  <text x="1479" y="928" font-family="FreeSans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">1</text>
+  <text x="1479" y="1070" font-family="FreeSans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">∞</text>
+  <rect x="1480" y="984.5" width="84" height="20" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1522" y="999.5" text-anchor="middle" font-family="FreeMono, monospace" font-size="12.5" font-weight="bold" fill="#334155">CASCADE</text>
+  <path d="M 1295,908 L 1295,1030 L 1175,1030 L 1175,1205 L 1128,1205" fill="none" stroke="#0f172a" stroke-width="2.2" marker-end="url(#arrow-solid)"/>
+  <text x="1304" y="928" font-family="FreeSans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">1</text>
+  <text x="1138" y="1196" font-family="FreeSans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">∞</text>
+  <rect x="1193" y="1018" width="84" height="20" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1235" y="1033" text-anchor="middle" font-family="FreeMono, monospace" font-size="12.5" font-weight="bold" fill="#334155">CASCADE</text>
+  <path d="M 1225,1320 L 1128,1320" fill="none" stroke="#0f172a" stroke-width="2.2" marker-end="url(#arrow-solid)"/>
+  <text x="1206" y="1311" font-family="FreeSans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">1</text>
+  <text x="1136" y="1311" font-family="FreeSans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">0..1</text>
+  <rect x="1134" y="1330" width="84" height="20" rx="3" fill="#ffffff" fill-opacity="0.96"/>
+  <text x="1176" y="1345" text-anchor="middle" font-family="FreeMono, monospace" font-size="12.5" font-weight="bold" fill="#334155">RESTRICT</text>
+  <rect x="44" y="1020" width="465" height="395" rx="7" fill="#f8fafc" stroke="#475569" stroke-width="1.6"/>
+  <text x="64" y="1055" font-family="FreeSans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0f172a">Условные обозначения (ЛР №1):</text>
+  <text x="64" y="1094" font-family="FreeMono, monospace" font-size="14.5" font-weight="bold" fill="#b91c1c">PK</text>
+  <text x="158" y="1094" font-family="FreeSans, Arial, sans-serif" font-size="15.5" fill="#0f172a">первичный ключ (IDENTITY(1,1))</text>
+  <text x="64" y="1129" font-family="FreeMono, monospace" font-size="14.5" font-weight="bold" fill="#1d4ed8">FK</text>
+  <text x="158" y="1129" font-family="FreeSans, Arial, sans-serif" font-size="15.5" fill="#0f172a">внешний ключ (ссылка на родителя)</text>
+  <text x="64" y="1164" font-family="FreeMono, monospace" font-size="14.5" font-weight="bold" fill="#6d28d9">UQ</text>
+  <text x="158" y="1164" font-family="FreeSans, Arial, sans-serif" font-size="15.5" fill="#0f172a">уникальный индекс (1:1 / ключ)</text>
+  <text x="64" y="1199" font-family="FreeMono, monospace" font-size="14.5" font-weight="bold" fill="#0f172a">Indexes</text>
+  <text x="158" y="1199" font-family="FreeSans, Arial, sans-serif" font-size="15.5" fill="#0f172a">индексы таблицы (рис. 5 ЛР №1)</text>
+  <text x="64" y="1234" font-family="FreeMono, monospace" font-size="14.5" font-weight="bold" fill="#0f172a">1 — ∞</text>
+  <text x="158" y="1234" font-family="FreeSans, Arial, sans-serif" font-size="15.5" fill="#0f172a">связь «один ко многим»</text>
+  <text x="64" y="1269" font-family="FreeMono, monospace" font-size="14.5" font-weight="bold" fill="#0f172a">1 — 0..1</text>
+  <text x="158" y="1269" font-family="FreeSans, Arial, sans-serif" font-size="15.5" fill="#0f172a">связь «один к одному» (опцион.)</text>
+  <text x="64" y="1304" font-family="FreeMono, monospace" font-size="14.5" font-weight="bold" fill="#334155">CASCADE</text>
+  <text x="158" y="1304" font-family="FreeSans, Arial, sans-serif" font-size="15.5" fill="#0f172a">каскадное удаление записей</text>
+  <text x="64" y="1339" font-family="FreeMono, monospace" font-size="14.5" font-weight="bold" fill="#334155">RESTRICT</text>
+  <text x="158" y="1339" font-family="FreeSans, Arial, sans-serif" font-size="15.5" fill="#0f172a">запрет удаления при ссылках</text>
+  <text x="64" y="1392" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="bold" fill="#1e3a5f">Нормализация: схема полностью приведена к 3НФ.</text>
+</svg>

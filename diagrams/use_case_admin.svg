@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1620" height="845" viewBox="0 0 1620 845">
+  <defs>
+    <marker id="arrow-open" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 10.5 6 L 1 10.5" fill="none" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-solid" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 10.5 6 L 1 10.5 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 10.5 6 L 1 10.5 z" fill="#15803d"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 10.5 6 L 1 10.5 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arrow-purple" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 10.5 6 L 1 10.5 z" fill="#6d28d9"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 10.5 6 L 1 10.5 z" fill="#1d4ed8"/>
+    </marker>
+    <filter id="shadow" x="-3%" y="-3%" width="106%" height="108%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0f172a" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <rect width="1620" height="845" fill="#ffffff"/>
+
+  <rect x="240" y="35" width="1345" height="695" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="2.4"/>
+  <text x="912.0" y="74.5" text-anchor="middle" font-family="FreeSerif, 'Times New Roman', serif" font-size="19" font-weight="bold" font-style="normal" fill="#0f172a">Программа автоматизации операций по выдаче кредитов в банке «Альфабанк» (Администратор)</text>
+  <g stroke="#0f172a" stroke-width="2.2" fill="none" stroke-linecap="round">
+    <circle cx="115.0" cy="338.8" r="17.6" fill="#ffffff"/>
+    <line x1="115.0" y1="356.4" x2="115.0" y2="402.6"/>
+    <line x1="88.6" y1="374.0" x2="141.4" y2="374.0"/>
+    <line x1="115.0" y1="402.6" x2="95.2" y2="435.6"/>
+    <line x1="115.0" y1="402.6" x2="134.8" y2="435.6"/>
+  </g>
+  <text x="115.0" y="467.6" text-anchor="middle" font-family="FreeSerif, 'Times New Roman', serif" font-size="19.8" font-weight="bold" font-style="normal" fill="#0f172a">Администратор</text>
+  <line x1="149.0" y1="385.0" x2="343.0" y2="385.0" stroke="#0f172a" stroke-width="2.2"/>
+  <text x="169.0" y="375.0" text-anchor="middle" font-family="FreeSerif, 'Times New Roman', serif" font-size="17" font-weight="bold" fill="#0f172a">1</text>
+  <text x="321.0" y="375.0" text-anchor="middle" font-family="FreeSerif, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#0f172a">*</text>
+  <path d="M 530.0 327.0 L 530.0 221.5" fill="none" stroke="#0f172a" stroke-width="1.8" stroke-dasharray="7,5" marker-end="url(#arrow-open)"/>
+  <path d="M 670.9 346.9 L 831.6 303.4" fill="none" stroke="#0f172a" stroke-width="1.8" stroke-dasharray="7,5" marker-end="url(#arrow-open)"/>
+  <path d="M 1276.9 201.3 L 1090.1 241.2" fill="none" stroke="#0f172a" stroke-width="1.8" stroke-dasharray="7,5" marker-end="url(#arrow-open)"/>
+  <path d="M 1268.5 322.8 L 1099.2 294.3" fill="none" stroke="#0f172a" stroke-width="1.8" stroke-dasharray="7,5" marker-end="url(#arrow-open)"/>
+  <path d="M 642.5 431.3 L 855.0 518.8" fill="none" stroke="#0f172a" stroke-width="1.8" stroke-dasharray="7,5" marker-end="url(#arrow-open)"/>
+  <path d="M 1250.0 560.0 L 1127.5 560.0" fill="none" stroke="#0f172a" stroke-width="1.8" stroke-dasharray="7,5" marker-end="url(#arrow-open)"/>
+  <ellipse cx="530.0" cy="385.0" rx="185.0" ry="56.0" fill="#fef3c7" stroke="#78350f" stroke-width="2.6" filter="url(#shadow)"/>
+  <text x="530.0" y="380.2" text-anchor="middle" font-family="FreeSerif, 'Times New Roman', serif" font-size="17" font-weight="bold" font-style="normal" fill="#0f172a">Автоматизация</text>
+  <text x="530.0" y="401.3" text-anchor="middle" font-family="FreeSerif, 'Times New Roman', serif" font-size="17" font-weight="bold" font-style="normal" fill="#0f172a">администрирования системы</text>
+  <ellipse cx="530.0" cy="175.0" rx="138.0" ry="42.0" fill="#f1f5f9" stroke="#0f172a" stroke-width="2.0" filter="url(#shadow)"/>
+  <text x="530.0" y="180.6" text-anchor="middle" font-family="FreeSerif, 'Times New Roman', serif" font-size="16.5" font-weight="normal" font-style="normal" fill="#0f172a">Войти в систему</text>
+  <ellipse cx="955.0" cy="270.0" rx="160.0" ry="46.0" fill="#fffbeb" stroke="#0f172a" stroke-width="2.0" filter="url(#shadow)"/>
+  <text x="955.0" y="265.4" text-anchor="middle" font-family="FreeSerif, 'Times New Roman', serif" font-size="16.5" font-weight="normal" font-style="normal" fill="#0f172a">Управлять учётными</text>
+  <text x="955.0" y="285.8" text-anchor="middle" font-family="FreeSerif, 'Times New Roman', serif" font-size="16.5" font-weight="normal" font-style="normal" fill="#0f172a">записями пользователей</text>
+  <ellipse cx="1400.0" cy="175.0" rx="148.0" ry="44.0" fill="#fffbeb" stroke="#0f172a" stroke-width="2.0" filter="url(#shadow)"/>
+  <text x="1400.0" y="170.4" text-anchor="middle" font-family="FreeSerif, 'Times New Roman', serif" font-size="16.5" font-weight="normal" font-style="normal" fill="#0f172a">Зарегистрировать</text>
+  <text x="1400.0" y="190.8" text-anchor="middle" font-family="FreeSerif, 'Times New Roman', serif" font-size="16.5" font-weight="normal" font-style="normal" fill="#0f172a">и заполнить анкету</text>
+  <ellipse cx="1400.0" cy="345.0" rx="148.0" ry="44.0" fill="#fffbeb" stroke="#0f172a" stroke-width="2.0" filter="url(#shadow)"/>
+  <text x="1400.0" y="340.4" text-anchor="middle" font-family="FreeSerif, 'Times New Roman', serif" font-size="16.5" font-weight="normal" font-style="normal" fill="#0f172a">Заблокировать или</text>
+  <text x="1400.0" y="360.8" text-anchor="middle" font-family="FreeSerif, 'Times New Roman', serif" font-size="16.5" font-weight="normal" font-style="normal" fill="#0f172a">разблокировать запись</text>
+  <ellipse cx="955.0" cy="560.0" rx="168.0" ry="46.0" fill="#fffbeb" stroke="#0f172a" stroke-width="2.0" filter="url(#shadow)"/>
+  <text x="955.0" y="555.4" text-anchor="middle" font-family="FreeSerif, 'Times New Roman', serif" font-size="16.5" font-weight="normal" font-style="normal" fill="#0f172a">Вести справочник</text>
+  <text x="955.0" y="575.8" text-anchor="middle" font-family="FreeSerif, 'Times New Roman', serif" font-size="16.5" font-weight="normal" font-style="normal" fill="#0f172a">кредитных продуктов</text>
+  <ellipse cx="1400.0" cy="560.0" rx="148.0" ry="46.0" fill="#fffbeb" stroke="#0f172a" stroke-width="2.0" filter="url(#shadow)"/>
+  <text x="1400.0" y="555.4" text-anchor="middle" font-family="FreeSerif, 'Times New Roman', serif" font-size="16.5" font-weight="normal" font-style="normal" fill="#0f172a">Включить или отключить</text>
+  <text x="1400.0" y="575.8" text-anchor="middle" font-family="FreeSerif, 'Times New Roman', serif" font-size="16.5" font-weight="normal" font-style="normal" fill="#0f172a">кредитный продукт</text>
+  <rect x="434.0" y="262.2" width="84.0" height="22" rx="4" fill="#ffffff" fill-opacity="0.95"/>
+  <text x="476.0" y="279.2" text-anchor="middle" font-family="FreeSerif, 'Times New Roman', serif" font-size="15.5" font-style="italic" fill="#0f172a">"включает"</text>
+  <rect x="699.3" y="295.1" width="84.0" height="22" rx="4" fill="#ffffff" fill-opacity="0.95"/>
+  <text x="741.3" y="312.1" text-anchor="middle" font-family="FreeSerif, 'Times New Roman', serif" font-size="15.5" font-style="italic" fill="#0f172a">"включает"</text>
+  <rect x="1131.3" y="191.2" width="92.4" height="22" rx="4" fill="#ffffff" fill-opacity="0.95"/>
+  <text x="1177.5" y="208.2" text-anchor="middle" font-family="FreeSerif, 'Times New Roman', serif" font-size="15.5" font-style="italic" fill="#0f172a">"расширяет"</text>
+  <rect x="1131.7" y="314.6" width="92.4" height="22" rx="4" fill="#ffffff" fill-opacity="0.95"/>
+  <text x="1177.9" y="331.6" text-anchor="middle" font-family="FreeSerif, 'Times New Roman', serif" font-size="15.5" font-style="italic" fill="#0f172a">"расширяет"</text>
+  <rect x="694.8" y="481.1" width="84.0" height="22" rx="4" fill="#ffffff" fill-opacity="0.95"/>
+  <text x="736.8" y="498.1" text-anchor="middle" font-family="FreeSerif, 'Times New Roman', serif" font-size="15.5" font-style="italic" fill="#0f172a">"включает"</text>
+  <rect x="1142.5" y="532.0" width="92.4" height="22" rx="4" fill="#ffffff" fill-opacity="0.95"/>
+  <text x="1188.8" y="549.0" text-anchor="middle" font-family="FreeSerif, 'Times New Roman', serif" font-size="15.5" font-style="italic" fill="#0f172a">"расширяет"</text>
+  <line x1="1400.0" y1="422.0" x2="1400.0" y2="389.0" stroke="#475569" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <polygon points="1255,422 1529,422 1545,438 1545,490 1255,490" fill="#fefce8" stroke="#475569" stroke-width="1.5" filter="url(#shadow)"/>
+  <polyline points="1529,422 1529,438 1545,438" fill="none" stroke="#475569" stroke-width="1.5"/>
+  <text x="1398.0" y="452.2" text-anchor="middle" font-family="FreeSerif, 'Times New Roman', serif" font-size="13.5" font-weight="normal" font-style="normal" fill="#0f172a">Запрещено отключать собственную</text>
+  <text x="1398.0" y="469.0" text-anchor="middle" font-family="FreeSerif, 'Times New Roman', serif" font-size="13.5" font-weight="normal" font-style="normal" fill="#0f172a">учётную запись и менять свою роль</text>
+  <rect x="290" y="750" width="1040" height="76" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="1.4"/>
+  <text x="310" y="775" font-family="FreeSerif, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#0f172a">Условные обозначения (UML, единый центральный вариант использования):</text>
+  <line x1="310" y1="803" x2="388" y2="803" stroke="#0f172a" stroke-width="2.2"/>
+  <text x="318" y="796" font-family="FreeSerif, 'Times New Roman', serif" font-size="14" font-weight="bold" fill="#0f172a">1</text>
+  <text x="378" y="798" font-family="FreeSerif, 'Times New Roman', serif" font-size="16" font-weight="bold" fill="#0f172a">*</text>
+  <text x="398" y="808" font-family="FreeSerif, 'Times New Roman', serif" font-size="15" fill="#0f172a">ассоциация (кратность)</text>
+  <line x1="595" y1="803" x2="675" y2="803" stroke="#0f172a" stroke-width="1.8" stroke-dasharray="6,4" marker-end="url(#arrow-open)"/>
+  <text x="685" y="808" font-family="FreeSerif, 'Times New Roman', serif" font-size="15" fill="#0f172a">"включает" («include»)</text>
+  <line x1="865" y1="803" x2="945" y2="803" stroke="#0f172a" stroke-width="1.8" stroke-dasharray="6,4" marker-end="url(#arrow-open)"/>
+  <text x="955" y="808" font-family="FreeSerif, 'Times New Roman', serif" font-size="15" fill="#0f172a">"расширяет" («extend»)</text>
+  <polygon points="1150,790 1172,790 1180,798 1180,814 1150,814" fill="#fefce8" stroke="#475569" stroke-width="1.3"/>
+  <text x="1190" y="808" font-family="FreeSerif, 'Times New Roman', serif" font-size="15" fill="#0f172a">примечание</text>
+</svg>

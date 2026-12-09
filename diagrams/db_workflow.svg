@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2220" height="1465" viewBox="0 0 2220 1465">
+  <defs>
+    <marker id="arrow-open" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 10.5 6 L 1 10.5" fill="none" stroke="#1e293b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-solid" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 10.5 6 L 1 10.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 10.5 6 L 1 10.5 z" fill="#15803d"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 10.5 6 L 1 10.5 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arrow-purple" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 10.5 6 L 1 10.5 z" fill="#6d28d9"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 10.5 6 L 1 10.5 z" fill="#1d4ed8"/>
+    </marker>
+    <filter id="shadow" x="-3%" y="-3%" width="106%" height="108%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect width="2220" height="1465" fill="#ffffff"/>
+
+  <rect x="24" y="20" width="2172" height="58" rx="8" fill="#1e3a5f"/>
+  <text x="1110.0" y="56.1" text-anchor="middle" font-family="FreeSans, Arial, sans-serif" font-size="21" font-weight="bold" font-style="normal" fill="#ffffff">Диаграмма работы реляционной базы данных AlfaBankDb (роли пользователей, транзакции, триггеры, схема 3НФ)</text>
+  <rect x="24" y="94" width="460" height="1235" rx="8" fill="#eff6ff" stroke="#cbd5e1" stroke-width="1.6"/>
+  <path d="M 32 94 H 476 Q 484 94 484 102 V 136 H 24 V 102 Q 24 94 32 94 Z" fill="#1d4ed8"/>
+  <text x="254.0" y="120.4" text-anchor="middle" font-family="FreeSans, Arial, sans-serif" font-size="16" font-weight="bold" font-style="normal" fill="#ffffff">1. Группы пользователей и запросы (ЛР №1)</text>
+  <rect x="508" y="94" width="790" height="1235" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.6"/>
+  <path d="M 516 94 H 1290 Q 1298 94 1298 102 V 136 H 508 V 102 Q 508 94 516 94 Z" fill="#0f766e"/>
+  <text x="903.0" y="120.4" text-anchor="middle" font-family="FreeSans, Arial, sans-serif" font-size="16" font-weight="bold" font-style="normal" fill="#ffffff">2. Механизм реализации транзакций (ЛР №7)</text>
+  <rect x="1322" y="94" width="874" height="1235" rx="8" fill="#faf5ff" stroke="#cbd5e1" stroke-width="1.6"/>
+  <path d="M 1330 94 H 2188 Q 2196 94 2196 102 V 136 H 1322 V 102 Q 1322 94 1330 94 Z" fill="#6d28d9"/>
+  <text x="1759.0" y="120.4" text-anchor="middle" font-family="FreeSans, Arial, sans-serif" font-size="16" font-weight="bold" font-style="normal" fill="#ffffff">3. База данных AlfaBankDb (3НФ, ЛР №1) и Триггеры (ЛР №7)</text>
+  <rect x="44" y="158" width="420" height="290" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="44" y="158" width="420" height="38" rx="8" fill="#2563eb" fill-opacity="0.12"/>
+  <line x1="44" y1="196" x2="464" y2="196" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="58" y="183" font-family="FreeSans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">Клиент</text>
+  <text x="452" y="182" text-anchor="end" font-family="FreeMono, monospace" font-size="12.5" font-weight="bold" fill="#2563eb">UserRole = 1</text>
+  <text x="58" y="218" font-family="FreeMono, monospace" font-size="13" font-weight="bold" fill="#2563eb">INSERT</text>
+  <text x="136" y="218" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">Users, ClientProfiles (регистрация)</text>
+  <text x="58" y="241" font-family="FreeMono, monospace" font-size="13" font-weight="bold" fill="#2563eb">INSERT</text>
+  <text x="136" y="241" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">CreditApplications (подача заявки)</text>
+  <text x="58" y="264" font-family="FreeMono, monospace" font-size="13" font-weight="bold" fill="#2563eb">SELECT</text>
+  <text x="136" y="264" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">CreditProducts (активные продукты)</text>
+  <text x="58" y="287" font-family="FreeMono, monospace" font-size="13" font-weight="bold" fill="#2563eb">SELECT</text>
+  <text x="136" y="287" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">CreditApplications (свои заявки)</text>
+  <text x="58" y="310" font-family="FreeMono, monospace" font-size="13" font-weight="bold" fill="#2563eb">SELECT</text>
+  <text x="136" y="310" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">Credits (свои кредиты и сводка)</text>
+  <text x="58" y="333" font-family="FreeMono, monospace" font-size="13" font-weight="bold" fill="#2563eb">SELECT</text>
+  <text x="136" y="333" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">CreditScheduleItems (график)</text>
+  <text x="58" y="356" font-family="FreeMono, monospace" font-size="13" font-weight="bold" fill="#2563eb">SELECT</text>
+  <text x="136" y="356" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">Payments (история платежей)</text>
+  <text x="58" y="379" font-family="FreeMono, monospace" font-size="13" font-weight="bold" fill="#2563eb">РЕЖИМ</text>
+  <text x="136" y="379" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">READ ONLY для выборок; проверка</text>
+  <text x="58" y="402" font-family="FreeMono, monospace" font-size="13" font-weight="bold" fill="#2563eb"></text>
+  <text x="136" y="402" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">лимитов продукта при INSERT</text>
+  <rect x="44" y="480" width="420" height="405" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="44" y="480" width="420" height="38" rx="8" fill="#0f766e" fill-opacity="0.12"/>
+  <line x1="44" y1="518" x2="464" y2="518" stroke="#0f766e" stroke-width="1.2"/>
+  <text x="58" y="505" font-family="FreeSans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">Кредитный специалист</text>
+  <text x="452" y="504" text-anchor="end" font-family="FreeMono, monospace" font-size="12.5" font-weight="bold" fill="#0f766e">UserRole = 2</text>
+  <text x="58" y="540" font-family="FreeMono, monospace" font-size="13" font-weight="bold" fill="#0f766e">SELECT</text>
+  <text x="136" y="540" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">CreditApplications + ClientProfiles</text>
+  <text x="58" y="563" font-family="FreeMono, monospace" font-size="13" font-weight="bold" fill="#0f766e"></text>
+  <text x="136" y="563" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">(очередь, анкета, скоринг, просрочки)</text>
+  <text x="58" y="586" font-family="FreeMono, monospace" font-size="13" font-weight="bold" fill="#0f766e">UPDATE</text>
+  <text x="136" y="586" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">CreditApplications (статус, баллы,</text>
+  <text x="58" y="609" font-family="FreeMono, monospace" font-size="13" font-weight="bold" fill="#0f766e"></text>
+  <text x="136" y="609" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">ПДН, комментарий, исполнитель)</text>
+  <text x="58" y="632" font-family="FreeMono, monospace" font-size="13" font-weight="bold" fill="#0f766e">INSERT</text>
+  <text x="136" y="632" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">Credits (выдача кредита Active)</text>
+  <text x="58" y="655" font-family="FreeMono, monospace" font-size="13" font-weight="bold" fill="#0f766e">INSERT</text>
+  <text x="136" y="655" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">CreditScheduleItems (N строк графика)</text>
+  <text x="58" y="678" font-family="FreeMono, monospace" font-size="13" font-weight="bold" fill="#0f766e">INSERT</text>
+  <text x="136" y="678" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">ApplicationStatusHistory (аудит)</text>
+  <text x="58" y="701" font-family="FreeMono, monospace" font-size="13" font-weight="bold" fill="#0f766e">INSERT</text>
+  <text x="136" y="701" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">Payments (регистрация платежа)</text>
+  <text x="58" y="724" font-family="FreeMono, monospace" font-size="13" font-weight="bold" fill="#0f766e">UPDATE</text>
+  <text x="136" y="724" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">CreditScheduleItems (Status = Paid)</text>
+  <text x="58" y="747" font-family="FreeMono, monospace" font-size="13" font-weight="bold" fill="#0f766e">UPDATE</text>
+  <text x="136" y="747" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">Credits (Closed при 0 неоплач.)</text>
+  <text x="58" y="770" font-family="FreeMono, monospace" font-size="13" font-weight="bold" fill="#0f766e">SELECT</text>
+  <text x="136" y="770" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">Портфель, поиск по ФИО/продукту</text>
+  <text x="58" y="793" font-family="FreeMono, monospace" font-size="13" font-weight="bold" fill="#0f766e">ТРАНЗ.</text>
+  <text x="136" y="793" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">Запускает транзакции Т1 и Т2</text>
+  <text x="58" y="816" font-family="FreeMono, monospace" font-size="13" font-weight="bold" fill="#0f766e"></text>
+  <text x="136" y="816" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">в режиме SET TRANSACTION READ WRITE</text>
+  <rect x="44" y="916" width="420" height="265" rx="8" fill="#ffffff" stroke="#b45309" stroke-width="1.8" filter="url(#shadow)"/>
+  <rect x="44" y="916" width="420" height="38" rx="8" fill="#b45309" fill-opacity="0.12"/>
+  <line x1="44" y1="954" x2="464" y2="954" stroke="#b45309" stroke-width="1.2"/>
+  <text x="58" y="941" font-family="FreeSans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#0f172a">Администратор</text>
+  <text x="452" y="940" text-anchor="end" font-family="FreeMono, monospace" font-size="12.5" font-weight="bold" fill="#b45309">UserRole = 3</text>
+  <text x="58" y="976" font-family="FreeMono, monospace" font-size="13" font-weight="bold" fill="#b45309">SELECT</text>
+  <text x="136" y="976" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">Users, ClientProfiles (все записи)</text>
+  <text x="58" y="999" font-family="FreeMono, monospace" font-size="13" font-weight="bold" fill="#b45309">INSERT</text>
+  <text x="136" y="999" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">Users (+ ClientProfiles для клиента)</text>
+  <text x="58" y="1022" font-family="FreeMono, monospace" font-size="13" font-weight="bold" fill="#b45309">UPDATE</text>
+  <text x="136" y="1022" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">Users (логин, ФИО, роль, пароль,</text>
+  <text x="58" y="1045" font-family="FreeMono, monospace" font-size="13" font-weight="bold" fill="#b45309"></text>
+  <text x="136" y="1045" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">IsActive; запрет самоотключения)</text>
+  <text x="58" y="1068" font-family="FreeMono, monospace" font-size="13" font-weight="bold" fill="#b45309">SELECT</text>
+  <text x="136" y="1068" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">CreditProducts (весь справочник)</text>
+  <text x="58" y="1091" font-family="FreeMono, monospace" font-size="13" font-weight="bold" fill="#b45309">INSERT</text>
+  <text x="136" y="1091" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">CreditProducts (новый продукт)</text>
+  <text x="58" y="1114" font-family="FreeMono, monospace" font-size="13" font-weight="bold" fill="#b45309">UPDATE</text>
+  <text x="136" y="1114" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">CreditProducts (ставки, лимиты,</text>
+  <text x="58" y="1137" font-family="FreeMono, monospace" font-size="13" font-weight="bold" fill="#b45309"></text>
+  <text x="136" y="1137" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">переключение активности IsActive)</text>
+  <rect x="528" y="156" width="750" height="538" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <rect x="528" y="156" width="750" height="34" rx="8" fill="#ccfbf1"/>
+  <line x1="528" y1="190" x2="1278" y2="190" stroke="#0f766e" stroke-width="1.3"/>
+  <text x="544" y="179" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="bold" fill="#115e59">Транзакция Т1: Одобрение кредитной заявки (ApproveApplicationAsync)</text>
+  <rect x="555" y="206" width="696" height="42" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="903.0" y="231.6" text-anchor="middle" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#0f172a">SET TRANSACTION READ WRITE;   BEGIN TRANSACTION;</text>
+  <line x1="903" y1="248" x2="903" y2="268" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow-solid)"/>
+  <rect x="555" y="270" width="420" height="52" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="765.0" y="292.1" text-anchor="middle" font-family="FreeSans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0f172a">1. Проверка Status = New и автоматический скоринг</text>
+  <text x="765.0" y="308.7" text-anchor="middle" font-family="FreeSans, Arial, sans-serif" font-size="13" font-weight="normal" fill="#0f172a">(4 критерия, ScorePoints, расчёт ПДН, проверка просрочек)</text>
+  <line x1="975" y1="296" x2="1012" y2="296" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow-solid)"/>
+  <polygon points="1132,262 1250,296 1132,330 1014,296" fill="#fef9c3" stroke="#854d0e" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="1132.0" y="292.3" text-anchor="middle" font-family="FreeSans, Arial, sans-serif" font-size="13" font-weight="bold" font-style="normal" fill="#0f172a">Скоринг пройден</text>
+  <text x="1132.0" y="308.5" text-anchor="middle" font-family="FreeSans, Arial, sans-serif" font-size="13" font-weight="bold" font-style="normal" fill="#0f172a">и Status = New?</text>
+  <polyline points="1132,330 1132,380" fill="none" stroke="#b91c1c" stroke-width="1.6" marker-end="url(#arrow-red)"/>
+  <text x="1142" y="355" font-family="FreeSans, Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#b91c1c">Нет</text>
+  <rect x="1018" y="382" width="232" height="48" rx="6" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="1134.0" y="402.1" text-anchor="middle" font-family="FreeMono, monospace" font-size="13" font-weight="bold" fill="#0f172a">ROLLBACK;</text>
+  <text x="1134.0" y="418.7" text-anchor="middle" font-family="FreeSans, Arial, sans-serif" font-size="13" font-weight="normal" fill="#0f172a">Отказ: изменения отменены</text>
+  <polyline points="765,322 765,348" fill="none" stroke="#15803d" stroke-width="1.6" marker-end="url(#arrow-green)"/>
+  <text x="774" y="341" font-family="FreeSans, Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#15803d">Да</text>
+  <rect x="555" y="350" width="420" height="36" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="765.0" y="372.6" text-anchor="middle" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#0f172a">SAVEPOINT sp_before_credit;</text>
+  <line x1="765" y1="386" x2="765" y2="404" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow-solid)"/>
+  <rect x="555" y="406" width="420" height="128" rx="6" fill="#ffffff" stroke="#0f766e" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <text x="568" y="426" font-family="FreeSans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0f766e">Атомарная группа DML-операций:</text>
+  <text x="568" y="449" font-family="FreeSans, Arial, sans-serif" font-size="12.5" fill="#1e293b">1) UPDATE CreditApplications SET Status=Approved, ScorePoints...</text>
+  <text x="568" y="471" font-family="FreeSans, Arial, sans-serif" font-size="12.5" fill="#1e293b">2) INSERT INTO Credits (Status=Active, IssuedOn, Amount, Rate)</text>
+  <text x="568" y="493" font-family="FreeSans, Arial, sans-serif" font-size="12.5" fill="#1e293b">3) INSERT INTO CreditScheduleItems (N строк аннуитета)</text>
+  <text x="568" y="515" font-family="FreeSans, Arial, sans-serif" font-size="12.5" fill="#1e293b">4) INSERT INTO ApplicationStatusHistory (New → Approved)</text>
+  <line x1="765" y1="534" x2="765" y2="554" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow-solid)"/>
+  <polygon points="765,556 895,588 765,620 635,588" fill="#fef9c3" stroke="#854d0e" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="765.0" y="584.3" text-anchor="middle" font-family="FreeSans, Arial, sans-serif" font-size="13" font-weight="bold" font-style="normal" fill="#0f172a">Все DML и триггеры</text>
+  <text x="765.0" y="600.5" text-anchor="middle" font-family="FreeSans, Arial, sans-serif" font-size="13" font-weight="bold" font-style="normal" fill="#0f172a">выполнены без ошибок?</text>
+  <polyline points="895,588 1005,588" fill="none" stroke="#b91c1c" stroke-width="1.7" marker-end="url(#arrow-red)"/>
+  <text x="948" y="580" text-anchor="middle" font-family="FreeSans, Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#b91c1c">Ошибка</text>
+  <rect x="1008" y="560" width="244" height="56" rx="6" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="1130.0" y="584.2" text-anchor="middle" font-family="FreeMono, monospace" font-size="12.5" font-weight="bold" fill="#0f172a">ROLLBACK TO sp_before_credit;</text>
+  <text x="1130.0" y="600.2" text-anchor="middle" font-family="FreeSans, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#0f172a">ROLLBACK; (откат всех таблиц)</text>
+  <line x1="765" y1="620" x2="765" y2="638" stroke="#15803d" stroke-width="1.8" marker-end="url(#arrow-green)"/>
+  <text x="776" y="633" font-family="FreeSans, Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#15803d">Да</text>
+  <rect x="580" y="640" width="370" height="42" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="765.0" y="665.6" text-anchor="middle" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#0f172a">COMMIT;  (фиксация кредита и графика)</text>
+  <rect x="528" y="714" width="750" height="444" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <rect x="528" y="714" width="750" height="34" rx="8" fill="#ccfbf1"/>
+  <line x1="528" y1="748" x2="1278" y2="748" stroke="#0f766e" stroke-width="1.3"/>
+  <text x="544" y="737" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="bold" fill="#115e59">Транзакция Т2: Регистрация платежа по графику (RegisterPaymentAsync)</text>
+  <rect x="555" y="764" width="696" height="40" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="903.0" y="788.6" text-anchor="middle" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#0f172a">SET TRANSACTION READ WRITE;   BEGIN TRANSACTION;</text>
+  <line x1="903" y1="804" x2="903" y2="822" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow-solid)"/>
+  <rect x="555" y="824" width="696" height="44" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="903.0" y="842.2" text-anchor="middle" font-family="FreeSans, Arial, sans-serif" font-size="12.8" font-weight="normal" fill="#0f172a">1. Валидация: Amount = PaymentAmount, IssuedOn ≤ PaidOn ≤ Today, Status = Planned</text>
+  <text x="903.0" y="858.5" text-anchor="middle" font-family="FreeSans, Arial, sans-serif" font-size="12.8" font-weight="normal" fill="#0f172a">SAVEPOINT sp_before_payment;</text>
+  <line x1="765" y1="868" x2="765" y2="886" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow-solid)"/>
+  <rect x="555" y="888" width="420" height="106" rx="6" fill="#ffffff" stroke="#0f766e" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <text x="568" y="908" font-family="FreeSans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0f766e">Атомарная группа DML-операций:</text>
+  <text x="568" y="931" font-family="FreeSans, Arial, sans-serif" font-size="12.5" fill="#1e293b">1) INSERT INTO Payments (CreditId, ScheduleItemId, PaidOn, Amount)</text>
+  <text x="568" y="953" font-family="FreeSans, Arial, sans-serif" font-size="12.5" fill="#1e293b">2) UPDATE CreditScheduleItems SET Status=Paid, PaidOn=...</text>
+  <text x="568" y="975" font-family="FreeSans, Arial, sans-serif" font-size="12.5" fill="#1e293b">3) IF (неоплаченных строк = 0): UPDATE Credits SET Status=Closed</text>
+  <line x1="765" y1="994" x2="765" y2="1014" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow-solid)"/>
+  <polygon points="765,1018 889,1048 765,1078 641,1048" fill="#fef9c3" stroke="#854d0e" stroke-width="1.6" filter="url(#shadow)"/>
+  <text x="765.0" y="1044.3" text-anchor="middle" font-family="FreeSans, Arial, sans-serif" font-size="13" font-weight="bold" font-style="normal" fill="#0f172a">Ошибок и нарушений</text>
+  <text x="765.0" y="1060.5" text-anchor="middle" font-family="FreeSans, Arial, sans-serif" font-size="13" font-weight="bold" font-style="normal" fill="#0f172a">целостности нет?</text>
+  <polyline points="889,1048 1005,1048" fill="none" stroke="#b91c1c" stroke-width="1.7" marker-end="url(#arrow-red)"/>
+  <text x="945" y="1040" text-anchor="middle" font-family="FreeSans, Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#b91c1c">Ошибка</text>
+  <rect x="1008" y="1020" width="244" height="56" rx="6" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="1130.0" y="1044.2" text-anchor="middle" font-family="FreeMono, monospace" font-size="12.5" font-weight="bold" fill="#0f172a">ROLLBACK TO sp_before_payment;</text>
+  <text x="1130.0" y="1060.2" text-anchor="middle" font-family="FreeSans, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#0f172a">ROLLBACK; (откат платежа)</text>
+  <line x1="765" y1="1078" x2="765" y2="1098" stroke="#15803d" stroke-width="1.8" marker-end="url(#arrow-green)"/>
+  <text x="776" y="1093" font-family="FreeSans, Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#15803d">Да</text>
+  <rect x="580" y="1100" width="370" height="42" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="765.0" y="1125.6" text-anchor="middle" font-family="FreeMono, monospace" font-size="13.5" font-weight="bold" fill="#0f172a">COMMIT;  (фиксация платежа и статуса)</text>
+  <rect x="528" y="1178" width="750" height="96" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="903.0" y="1205.8" text-anchor="middle" font-family="FreeMono, monospace" font-size="12.8" font-weight="bold" fill="#0f172a">SET TRANSACTION READ ONLY;  (аналитические и справочные SELECT-запросы)</text>
+  <text x="903.0" y="1222.2" text-anchor="middle" font-family="FreeSans, Arial, sans-serif" font-size="12.8" font-weight="normal" fill="#0f172a">• Поиск очереди заявок по индексу IX_CreditApplications_Status_CreatedAt</text>
+  <text x="903.0" y="1238.5" text-anchor="middle" font-family="FreeSans, Arial, sans-serif" font-size="12.8" font-weight="normal" fill="#0f172a">• Проверка просроченных платежей клиента при скоринге (JOIN Credits → CreditScheduleItems)</text>
+  <text x="903.0" y="1254.9" text-anchor="middle" font-family="FreeSans, Arial, sans-serif" font-size="12.8" font-weight="normal" fill="#0f172a">• Сводка клиента, портфель кредитов, график платежей и справочник CreditProducts</text>
+  <rect x="1342" y="156" width="834" height="638" rx="8" fill="#ffffff" stroke="#6d28d9" stroke-width="1.8"/>
+  <rect x="1342" y="156" width="834" height="34" rx="8" fill="#ede9fe"/>
+  <line x1="1342" y1="190" x2="2176" y2="190" stroke="#6d28d9" stroke-width="1.3"/>
+  <text x="1358" y="179" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="bold" fill="#4c1d95">Реляционные таблицы AlfaBankDb (приведены к 3НФ, SQL Server LocalDB)</text>
+  <rect x="1360" y="206" width="236" height="128" rx="5" fill="#ffffff" stroke="#334155" stroke-width="1.4" filter="url(#shadow)"/>
+  <rect x="1360" y="206" width="236" height="26" rx="5" fill="#1e3a5f"/>
+  <text x="1478.0" y="224" text-anchor="middle" font-family="FreeSans, Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#ffffff">Users</text>
+  <text x="1368" y="250" font-family="FreeMono, monospace" font-size="11" font-weight="bold" fill="#be123c">PK</text>
+  <text x="1418" y="250" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">Id (int IDENTITY)</text>
+  <text x="1368" y="268" font-family="FreeMono, monospace" font-size="11" font-weight="bold" fill="#475569">UQ</text>
+  <text x="1418" y="268" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">Login (nvarchar(100))</text>
+  <text x="1418" y="286" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">PasswordHash, FullName</text>
+  <text x="1418" y="304" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">Role (int), IsActive (bit)</text>
+  <text x="1418" y="322" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">CreatedAt (datetime2)</text>
+  <rect x="1638" y="206" width="240" height="128" rx="5" fill="#ffffff" stroke="#334155" stroke-width="1.4" filter="url(#shadow)"/>
+  <rect x="1638" y="206" width="240" height="26" rx="5" fill="#1e3a5f"/>
+  <text x="1758.0" y="224" text-anchor="middle" font-family="FreeSans, Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#ffffff">ClientProfiles</text>
+  <text x="1646" y="250" font-family="FreeMono, monospace" font-size="11" font-weight="bold" fill="#be123c">PK</text>
+  <text x="1696" y="250" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">Id (int IDENTITY)</text>
+  <text x="1646" y="268" font-family="FreeMono, monospace" font-size="11" font-weight="bold" fill="#1d4ed8">FK,UQ</text>
+  <text x="1696" y="268" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">UserId → Users.Id</text>
+  <text x="1696" y="286" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">PassportNumber, BirthDate</text>
+  <text x="1696" y="304" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">Address, Employer, Months</text>
+  <text x="1696" y="322" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">MonthlyIncome, Expenses</text>
+  <rect x="1920" y="206" width="236" height="128" rx="5" fill="#ffffff" stroke="#334155" stroke-width="1.4" filter="url(#shadow)"/>
+  <rect x="1920" y="206" width="236" height="26" rx="5" fill="#1e3a5f"/>
+  <text x="2038.0" y="224" text-anchor="middle" font-family="FreeSans, Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#ffffff">CreditProducts</text>
+  <text x="1928" y="250" font-family="FreeMono, monospace" font-size="11" font-weight="bold" fill="#be123c">PK</text>
+  <text x="1978" y="250" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">Id (int IDENTITY)</text>
+  <text x="1978" y="268" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">Name, AnnualInterestRate</text>
+  <text x="1978" y="286" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">MinAmount, MaxAmount</text>
+  <text x="1978" y="304" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">MinTerm, MaxTermMonths</text>
+  <text x="1978" y="322" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">Description, IsActive</text>
+  <rect x="1360" y="396" width="236" height="134" rx="5" fill="#ffffff" stroke="#334155" stroke-width="1.4" filter="url(#shadow)"/>
+  <rect x="1360" y="396" width="236" height="26" rx="5" fill="#4c1d95"/>
+  <text x="1478.0" y="414" text-anchor="middle" font-family="FreeSans, Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#ffffff">ApplicationStatusHistory</text>
+  <text x="1368" y="440" font-family="FreeMono, monospace" font-size="11" font-weight="bold" fill="#be123c">PK</text>
+  <text x="1418" y="440" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">Id (int IDENTITY)</text>
+  <text x="1368" y="458" font-family="FreeMono, monospace" font-size="11" font-weight="bold" fill="#1d4ed8">FK</text>
+  <text x="1418" y="458" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">CreditApplicationId</text>
+  <text x="1368" y="476" font-family="FreeMono, monospace" font-size="11" font-weight="bold" fill="#1d4ed8">FK</text>
+  <text x="1418" y="476" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">ChangedByUserId</text>
+  <text x="1418" y="494" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">FromStatus, ToStatus</text>
+  <text x="1418" y="512" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">ChangedAt, Comment</text>
+  <rect x="1638" y="396" width="240" height="134" rx="5" fill="#ffffff" stroke="#334155" stroke-width="1.4" filter="url(#shadow)"/>
+  <rect x="1638" y="396" width="240" height="26" rx="5" fill="#0f766e"/>
+  <text x="1758.0" y="414" text-anchor="middle" font-family="FreeSans, Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#ffffff">CreditApplications</text>
+  <text x="1646" y="440" font-family="FreeMono, monospace" font-size="11" font-weight="bold" fill="#be123c">PK</text>
+  <text x="1696" y="440" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">Id (int IDENTITY)</text>
+  <text x="1646" y="458" font-family="FreeMono, monospace" font-size="11" font-weight="bold" fill="#1d4ed8">FK</text>
+  <text x="1696" y="458" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">ClientProfileId, ProductId</text>
+  <text x="1646" y="476" font-family="FreeMono, monospace" font-size="11" font-weight="bold" fill="#1d4ed8">FK</text>
+  <text x="1696" y="476" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">ReviewedByUserId (NULL)</text>
+  <text x="1646" y="494" font-family="FreeMono, monospace" font-size="11" font-weight="bold" fill="#475569">IX</text>
+  <text x="1696" y="494" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">Status, CreatedAt</text>
+  <text x="1696" y="512" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">Amount, Term, Score, ПДН</text>
+  <rect x="1920" y="396" width="236" height="134" rx="5" fill="#ffffff" stroke="#334155" stroke-width="1.4" filter="url(#shadow)"/>
+  <rect x="1920" y="396" width="236" height="26" rx="5" fill="#0f766e"/>
+  <text x="2038.0" y="414" text-anchor="middle" font-family="FreeSans, Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#ffffff">Credits</text>
+  <text x="1928" y="440" font-family="FreeMono, monospace" font-size="11" font-weight="bold" fill="#be123c">PK</text>
+  <text x="1978" y="440" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">Id (int IDENTITY)</text>
+  <text x="1928" y="458" font-family="FreeMono, monospace" font-size="11" font-weight="bold" fill="#1d4ed8">FK,UQ</text>
+  <text x="1978" y="458" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">CreditApplicationId</text>
+  <text x="1978" y="476" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">IssuedOn, Amount, Rate</text>
+  <text x="1978" y="494" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">TermMonths, Status</text>
+  <text x="1978" y="512" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">ClosedOn (date NULL)</text>
+  <rect x="1485" y="586" width="275" height="132" rx="5" fill="#ffffff" stroke="#334155" stroke-width="1.4" filter="url(#shadow)"/>
+  <rect x="1485" y="586" width="275" height="26" rx="5" fill="#1e3a5f"/>
+  <text x="1622.5" y="604" text-anchor="middle" font-family="FreeSans, Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#ffffff">Payments</text>
+  <text x="1493" y="630" font-family="FreeMono, monospace" font-size="11" font-weight="bold" fill="#be123c">PK</text>
+  <text x="1543" y="630" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">Id (int IDENTITY)</text>
+  <text x="1493" y="648" font-family="FreeMono, monospace" font-size="11" font-weight="bold" fill="#1d4ed8">FK</text>
+  <text x="1543" y="648" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">CreditId → Credits.Id</text>
+  <text x="1493" y="666" font-family="FreeMono, monospace" font-size="11" font-weight="bold" fill="#1d4ed8">FK,UQ</text>
+  <text x="1543" y="666" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">CreditScheduleItemId</text>
+  <text x="1493" y="684" font-family="FreeMono, monospace" font-size="11" font-weight="bold" fill="#1d4ed8">FK</text>
+  <text x="1543" y="684" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">RegisteredByUserId</text>
+  <text x="1543" y="702" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">PaidOn, Amount, Status</text>
+  <rect x="1855" y="586" width="300" height="132" rx="5" fill="#ffffff" stroke="#334155" stroke-width="1.4" filter="url(#shadow)"/>
+  <rect x="1855" y="586" width="300" height="26" rx="5" fill="#1e3a5f"/>
+  <text x="2005.0" y="604" text-anchor="middle" font-family="FreeSans, Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#ffffff">CreditScheduleItems</text>
+  <text x="1863" y="630" font-family="FreeMono, monospace" font-size="11" font-weight="bold" fill="#be123c">PK</text>
+  <text x="1913" y="630" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">Id (int IDENTITY)</text>
+  <text x="1863" y="648" font-family="FreeMono, monospace" font-size="11" font-weight="bold" fill="#1d4ed8">FK,UQ</text>
+  <text x="1913" y="648" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">CreditId + Number</text>
+  <text x="1913" y="666" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">DueDate, PaymentAmount</text>
+  <text x="1913" y="684" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">Interest, Principal, Debt</text>
+  <text x="1913" y="702" font-family="FreeSans, Arial, sans-serif" font-size="12" fill="#0f172a">Status (int), PaidOn (NULL)</text>
+  <path d="M 1596,270 L 1636,270" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#arrow-solid)"/>
+  <text x="1602" y="263" font-family="FreeSans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0f172a">1</text>
+  <text x="1612" y="286" font-family="FreeSans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0f172a">0..1</text>
+  <path d="M 1758,334 L 1758,394" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#arrow-solid)"/>
+  <text x="1765" y="350" font-family="FreeSans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0f172a">1</text>
+  <text x="1765" y="386" font-family="FreeSans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0f172a">∞</text>
+  <path d="M 2038,334 L 2038,366 L 1835,366 L 1835,394" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#arrow-solid)"/>
+  <text x="2045" y="350" font-family="FreeSans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0f172a">1</text>
+  <text x="1842" y="386" font-family="FreeSans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0f172a">∞</text>
+  <path d="M 1638,463 L 1598,463" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#arrow-solid)"/>
+  <text x="1626" y="456" font-family="FreeSans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0f172a">1</text>
+  <text x="1604" y="479" font-family="FreeSans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0f172a">∞</text>
+  <path d="M 1878,463 L 1918,463" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#arrow-solid)"/>
+  <text x="1884" y="456" font-family="FreeSans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0f172a">1</text>
+  <text x="1890" y="479" font-family="FreeSans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0f172a">0..1</text>
+  <path d="M 2038,530 L 2038,584" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#arrow-solid)"/>
+  <text x="2045" y="546" font-family="FreeSans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0f172a">1</text>
+  <text x="2045" y="576" font-family="FreeSans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0f172a">∞</text>
+  <path d="M 1955,530 L 1955,558 L 1622,558 L 1622,584" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#arrow-solid)"/>
+  <text x="1962" y="546" font-family="FreeSans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0f172a">1</text>
+  <text x="1629" y="576" font-family="FreeSans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0f172a">∞</text>
+  <path d="M 1855,652 L 1762,652" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#arrow-solid)"/>
+  <text x="1842" y="645" font-family="FreeSans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0f172a">1</text>
+  <text x="1768" y="668" font-family="FreeSans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0f172a">0..1</text>
+  <rect x="1360" y="734" width="796" height="44" rx="6" fill="#f5f3ff" stroke="#a78bfa" stroke-width="1.2"/>
+  <text x="1758.0" y="752.4" text-anchor="middle" font-family="FreeSans, Arial, sans-serif" font-size="12.5" font-weight="bold" font-style="normal" fill="#4c1d95">Соответствие 3НФ (ЛР №1): 1НФ — атомарные поля; 2НФ — вынесены ClientProfiles и CreditProducts;</text>
+  <text x="1758.0" y="768.1" text-anchor="middle" font-family="FreeSans, Arial, sans-serif" font-size="12.5" font-weight="bold" font-style="normal" fill="#4c1d95">3НФ — нет транзитивных зависимостей; целостность обеспечена FK (CASCADE / RESTRICT) и индексами UQ / IX.</text>
+  <rect x="1342" y="814" width="834" height="492" rx="8" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+  <rect x="1342" y="814" width="834" height="34" rx="8" fill="#ede9fe"/>
+  <line x1="1342" y1="848" x2="2176" y2="848" stroke="#6d28d9" stroke-width="1.3"/>
+  <text x="1358" y="837" font-family="FreeSans, Arial, sans-serif" font-size="15.5" font-weight="bold" fill="#4c1d95">Триггеры базы данных (FOR EACH ROW, доступ к NEW и OLD — ЛР №7)</text>
+  <rect x="1360" y="866" width="796" height="126" rx="6" fill="#faf5ff" stroke="#7c3aed" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="1374" y="889" font-family="FreeMono, monospace" font-size="14" font-weight="bold" fill="#5b21b6">TRG_ValidateApplicationLimits</text>
+  <text x="2142" y="888" text-anchor="end" font-family="FreeMono, monospace" font-size="12.5" font-weight="bold" fill="#0f766e">BEFORE INSERT ON CreditApplications</text>
+  <line x1="1370" y1="898" x2="2146" y2="898" stroke="#c4b5fd" stroke-width="1"/>
+  <text x="1374" y="918" font-family="FreeSans, Arial, sans-serif" font-size="13" fill="#1e293b">• Назначение: проверка бизнес-правил на уровне БД до вставки новой кредитной заявки.</text>
+  <text x="1374" y="940" font-family="FreeSans, Arial, sans-serif" font-size="13" fill="#1e293b">• Логика: проверяет CreditProducts.IsActive = 1, MinAmount ≤ NEW.Amount ≤ MaxAmount,</text>
+  <text x="1374" y="962" font-family="FreeSans, Arial, sans-serif" font-size="13" fill="#1e293b">  MinTermMonths ≤ NEW.TermMonths ≤ MaxTermMonths; при нарушении отменяет операцию.</text>
+  <rect x="1360" y="1012" width="796" height="126" rx="6" fill="#faf5ff" stroke="#7c3aed" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="1374" y="1035" font-family="FreeMono, monospace" font-size="14" font-weight="bold" fill="#5b21b6">TRG_AuditApplicationStatus</text>
+  <text x="2142" y="1034" text-anchor="end" font-family="FreeMono, monospace" font-size="12.5" font-weight="bold" fill="#0f766e">AFTER UPDATE ON CreditApplications</text>
+  <line x1="1370" y1="1044" x2="2146" y2="1044" stroke="#c4b5fd" stroke-width="1"/>
+  <text x="1374" y="1064" font-family="FreeSans, Arial, sans-serif" font-size="13" fill="#1e293b">• Назначение: автоматический аудит смены статусов заявок (аналог таблицы ARHiV в ЛР №7).</text>
+  <text x="1374" y="1086" font-family="FreeSans, Arial, sans-serif" font-size="13" fill="#1e293b">• Логика: если OLD.Status &lt;&gt; NEW.Status → INSERT INTO ApplicationStatusHistory</text>
+  <text x="1374" y="1108" font-family="FreeSans, Arial, sans-serif" font-size="13" fill="#1e293b">  (NEW.Id, OLD.Status, NEW.Status, NOW(), NEW.ReviewedByUserId, NEW.DecisionComment).</text>
+  <rect x="1360" y="1158" width="796" height="130" rx="6" fill="#faf5ff" stroke="#7c3aed" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="1374" y="1181" font-family="FreeMono, monospace" font-size="14" font-weight="bold" fill="#5b21b6">TRG_SyncPaymentAndCredit</text>
+  <text x="2142" y="1180" text-anchor="end" font-family="FreeMono, monospace" font-size="12.5" font-weight="bold" fill="#0f766e">AFTER INSERT ON Payments</text>
+  <line x1="1370" y1="1190" x2="2146" y2="1190" stroke="#c4b5fd" stroke-width="1"/>
+  <text x="1374" y="1210" font-family="FreeSans, Arial, sans-serif" font-size="13" fill="#1e293b">• Назначение: синхронизация графика и автоматическое закрытие погашенного кредита.</text>
+  <text x="1374" y="1232" font-family="FreeSans, Arial, sans-serif" font-size="13" fill="#1e293b">• Логика: UPDATE CreditScheduleItems SET Status=Paid, PaidOn=NEW.PaidOn WHERE Id=NEW.CreditScheduleItemId;</text>
+  <text x="1374" y="1254" font-family="FreeSans, Arial, sans-serif" font-size="13" fill="#1e293b">  если COUNT(непогашенных строк по NEW.CreditId) = 0 → UPDATE Credits SET Status=Closed, ClosedOn=NEW.PaidOn.</text>
+  <path d="M 464 300 L 496 300 L 496 1226 L 526 1226" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow-blue)"/>
+  <path d="M 464 590 L 490 590 L 490 227 L 526 227" fill="none" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arrow-solid)"/>
+  <path d="M 464 785 L 526 785" fill="none" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arrow-solid)"/>
+  <path d="M 464 1155 L 486 1155 L 486 1306 L 1308 1306 L 1308 270 L 1340 270" fill="none" stroke="#b45309" stroke-width="1.9" stroke-dasharray="6,4" marker-end="url(#arrow-solid)"/>
+  <rect x="615" y="1294" width="570" height="22" rx="4" fill="#ffffff" fill-opacity="0.95"/>
+  <text x="900" y="1310" text-anchor="middle" font-family="FreeSans, Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#92400e">Администратор: прямое управление Users, ClientProfiles, CreditProducts (DML)</text>
+  <path d="M 950 661 L 1296 661 L 1296 465 L 1340 465" fill="none" stroke="#15803d" stroke-width="2.4" marker-end="url(#arrow-green)"/>
+  <path d="M 950 1121 L 1296 1121 L 1296 655 L 1340 655" fill="none" stroke="#15803d" stroke-width="2.4" marker-end="url(#arrow-green)"/>
+  <path d="M 1758 814 L 1758 796" fill="none" stroke="#6d28d9" stroke-width="2.2" stroke-dasharray="5,3" marker-end="url(#arrow-purple)"/>
+  <rect x="24" y="1348" width="2172" height="96" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4"/>
+  <text x="44" y="1376" font-family="FreeSans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Условные обозначения (ЛР №1 + ЛР №7):</text>
+  <line x1="44" y1="1410" x2="88" y2="1410" stroke="#0f766e" stroke-width="2.4" />
+  <text x="98" y="1415" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">инициация транзакции (READ WRITE)</text>
+  <line x1="365" y1="1410" x2="409" y2="1410" stroke="#15803d" stroke-width="2.4" />
+  <text x="419" y="1415" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">COMMIT — фиксация изменений в БД</text>
+  <line x1="695" y1="1410" x2="739" y2="1410" stroke="#b91c1c" stroke-width="2.4" />
+  <text x="749" y="1415" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">ROLLBACK / ROLLBACK TO SAVEPOINT — откат</text>
+  <line x1="1085" y1="1410" x2="1129" y2="1410" stroke="#2563eb" stroke-width="2.4" />
+  <text x="1139" y="1415" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">READ ONLY — выборки (SELECT)</text>
+  <line x1="1385" y1="1410" x2="1429" y2="1410" stroke="#6d28d9" stroke-width="2.4" stroke-dasharray="5,3"/>
+  <text x="1439" y="1415" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">срабатывание триггера (BEFORE/AFTER, NEW/OLD)</text>
+  <line x1="1815" y1="1410" x2="1859" y2="1410" stroke="#334155" stroke-width="2.4" />
+  <text x="1869" y="1415" font-family="FreeSans, Arial, sans-serif" font-size="13.5" fill="#1e293b">связь FK (1 — ∞, 1 — 0..1)</text>
+</svg>
